@@ -1,4 +1,5 @@
 # Wireshark Network Traffic Analysis
+Author: Ankit Bhattacharjee
 
 ## Objective
 This analysis was performed on locally generated traffic in a controlled environment
