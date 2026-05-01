@@ -1,7 +1,7 @@
 # Wireshark Network Traffic Analysis
 
 ## Objective
-This project demonstrates network traffic analysis using Wireshark by capturing and analyzing DNS, TCP, TLS, and HTTP protocols.
+This analysis was performed on locally generated traffic in a controlled environment
 
 ## Tools Used
 - Wireshark
@@ -22,10 +22,14 @@ This project demonstrates network traffic analysis using Wireshark by capturing 
 - Observed TLS handshake (Client Hello, Server Hello)
 - Demonstrates secure HTTPS communication
 
+TCP ensures reliable communication using sequence and acknowledgment numbers.
+
 ### HTTP Analysis
 - Observed HTTP GET requests
 - Example: GET /ncc.txt HTTP/1.1
 - Server response: 200 OK
+
+HTTP traffic is unencrypted, allowing visibility of request details such as headers and paths.
 
 ## Screenshots
 
@@ -46,3 +50,6 @@ This project demonstrates network traffic analysis using Wireshark by capturing 
 - TCP establishes reliable connections
 - TLS ensures encrypted communication
 - HTTP handles web requests and responses
+
+- Observed **TCP 3-way handshake**
+- Detected **TLS encrypted communication**
